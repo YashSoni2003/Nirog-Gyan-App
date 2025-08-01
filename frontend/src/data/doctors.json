@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1",
+    "name": "Dr. Aarti Mehra",
+    "specialization": "Dermatologist",
+    "image": "doctor2.jpg",
+    "availability": "Available Today",
+    "schedule": {
+      "Monday": ["10:00 AM", "2:00 PM"],
+      "Tuesday": ["12:00 PM", "3:00 PM"],
+      "Wednesday": [],
+      "Thursday": [],
+      "Friday": [],
+      "Saturday": [],
+      "Sunday": []
+    }
+  },
+  {
+    "id": "2",
+    "name": "Dr. Ravi Kumar",
+    "specialization": "Cardiologist",
+    "image": "doctor1.jpg",
+    "availability": "Fully Booked",
+    "schedule": {
+      "Monday": [],
+      "Tuesday": [],
+      "Wednesday": ["11:00 AM"],
+      "Thursday": ["1:00 PM"],
+      "Friday": [],
+      "Saturday": [],
+      "Sunday": []
+    }
+  },
+  {
+    "id": "3",
+    "name": "Dr. Neha Shah",
+    "specialization": "Pediatrician",
+    "image": "doctor5.jpg",
+    "availability": "Available Today",
+    "schedule": {
+      "Monday": ["9:00 AM", "1:00 PM"],
+      "Tuesday": ["10:00 AM", "4:00 PM"],
+      "Wednesday": [],
+      "Thursday": [],
+      "Friday": [],
+      "Saturday": [],
+      "Sunday": []
+    }
+  },
+  {
+    "id": "4",
+    "name": "Dr. Anil Bhatia",
+    "specialization": "Orthopedic Surgeon",
+    "image": "doctor4.jpg",
+    "availability": "On Leave",
+    "schedule": {
+      "Monday": [],
+      "Tuesday": [],
+      "Wednesday": [],
+      "Thursday": [],
+      "Friday": [],
+      "Saturday": [],
+      "Sunday": []
+    }
+  },
+  {
+    "id": "5",
+    "name": "Dr. Pooja Nair",
+    "specialization": "Gynecologist",
+    "image": "doctor6.jpg",
+    "availability": "Available Today",
+    "schedule": {
+      "Monday": ["11:00 AM", "2:00 PM"],
+      "Tuesday": ["1:00 PM", "3:30 PM"],
+      "Wednesday": [],
+      "Thursday": [],
+      "Friday": [],
+      "Saturday": [],
+      "Sunday": []
+    }
+  },
+  {
+    "id": "6",
+    "name": "Dr. Sanjay Verma",
+    "specialization": "Neurologist",
+    "image": "doctor3.jpg",
+    "availability": "Fully Booked",
+    "schedule": {
+      "Monday": [],
+      "Tuesday": [],
+      "Wednesday": [],
+      "Thursday": ["10:00 AM", "12:00 PM"],
+      "Friday": [],
+      "Saturday": [],
+      "Sunday": []
+    }
+  }
+]
